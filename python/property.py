@@ -12,3 +12,8 @@ class Property:
         annual_cash_flow = self.calculate_cash_flow() * 12
         roi = (annual_cash_flow / self.price) * 100
         return roi
+
+    def calculate_cap_rate(self):
+        cap_rate = (self.calculate_cash_flow() * 12) / self.price * 100
+        return cap_rate
+    
